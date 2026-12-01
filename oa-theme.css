@@ -1,0 +1,75 @@
+/* Повнорозмірна рамка Острозької академії без накладання елементів */
+.reveal .slides section {
+  height: 660px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  border: 3px solid #1b365d;
+  outline: 1px solid #c59b27;
+  outline-offset: -8px;
+  padding: 28px 42px 22px 42px !important;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+/* Центрування лише для титульного слайда */
+.reveal .slides section#title-slide {
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+.reveal h1 {
+  color: #1b365d;
+  font-size: 46px !important;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.reveal h2 {
+  color: #1b365d;
+  font-size: 38px !important;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 18px !important;
+}
+
+.reveal p, .reveal li, .reveal td, .reveal th {
+  font-size: 24px !important;
+  color: #222222;
+  line-height: 1.35;
+}
+
+.reveal table {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.accent {
+  color: #d95f02;
+  font-weight: 700;
+}
+
+.muted {
+  color: #666666;
+}
+
+/* Нижній блок завжди притиснутий донизу слайда */
+.slide-bottom {
+  margin-top: auto !important;
+  padding-top: 12px;
+}
+
+.takeaway {
+  padding: 10px 16px;
+  border-left: 5px solid #c59b27;
+  background-color: #f8f9fa;
+  font-size: 22px !important;
+  font-weight: 600;
+  color: #1b365d;
+  margin-bottom: 6px;
+}
+
+.source-line {
+  font-size: 16px !important;
+  color: #777777;
+}
